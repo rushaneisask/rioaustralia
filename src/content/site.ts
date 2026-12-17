@@ -25,7 +25,7 @@ export const site = {
   url: "https://rioaustralia.com.au",
   tagline: "Commercial cleaning, done properly.",
   description:
-    "RIO Australia provides commercial cleaning for offices, medical and dental clinics and real estate agencies across south-east Melbourne, from Cranbourne to Mornington. Police-checked cleaners, fixed weekly schedules, free on-site quotes.",
+    "RIO Australia provides commercial cleaning for offices, medical and dental clinics and real estate agencies from south-east Melbourne down to the Mornington Peninsula. Police-checked cleaners, fixed weekly schedules, free on-site quotes.",
   foundedDate: "2020-07-02",
   foundedLabel: "Since 2020",
   region: "South-east Melbourne & the Mornington Peninsula",
@@ -132,14 +132,14 @@ export const site = {
   /* Cleaning division ( /cleaning )                                    */
   /* ---------------------------------------------------------------- */
   cleaning: {
-    seoTitle: "Commercial Cleaning Cranbourne to Mornington | RIO Australia",
+    seoTitle: "Commercial Cleaning South-East Melbourne & Peninsula | RIO Australia",
     seoDescription:
       "Office, medical, dental and real estate agency cleaning across south-east Melbourne and the Mornington Peninsula. 1 to 5 cleans a week, police-checked cleaners, free on-site quotes.",
     eyebrow: "RIO Australia Cleaning",
     title: ["Commercial cleaning", "that never skips", "a step."],
     titleAccentIndex: 2,
     lead:
-      "Regular cleaning for offices, medical and dental clinics and real estate agencies, from Cranbourne down to Mornington. One to five cleans a week, done the same thorough way every time.",
+      "Regular cleaning for offices, medical and dental clinics and real estate agencies, from south-east Melbourne down to the Mornington Peninsula. One to five cleans a week, done the same thorough way every time.",
     primaryCta: { label: "Get a free quote", href: "/contact/" },
     secondaryCta: { label: "Watch our method", href: "#method" },
 
@@ -268,9 +268,9 @@ export const site = {
 
     areas: {
       eyebrow: "Service areas",
-      title: "Cranbourne to Mornington.",
+      title: "South-east Melbourne to the Peninsula.",
       lead:
-        "We clean across south-east Melbourne and the Mornington Peninsula. If you're nearby but not listed, ask us anyway.",
+        "We clean right across south-east Melbourne and down the Mornington Peninsula. These are just some of the suburbs we cover, so if yours isn't here, ask us anyway.",
       list: [
         "Cranbourne",
         "Cranbourne North",
@@ -316,7 +316,7 @@ export const site = {
         },
         {
           q: "Which areas do you cover?",
-          a: "South-east Melbourne and the Mornington Peninsula, from Cranbourne and the surrounding suburbs down to Mornington and Mount Martha.",
+          a: "South-east Melbourne down to the Mornington Peninsula. If you're not sure whether we come to you, call or text us and we'll tell you.",
         },
         {
           q: "Do you clean windows on upper floors?",

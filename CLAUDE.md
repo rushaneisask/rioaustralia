@@ -3,10 +3,10 @@
 Read `AGENTS.md` too (Next.js 16 rules: check `node_modules/next/dist/docs/` before using Next APIs).
 
 ## The business
-- **RIO Australia** is the user's dad's commercial cleaning business in south-east Melbourne. It was formerly "Rio Clean Group" (riocleangroup.com.au). The new domain is **rioaustralia.com.au** (not live yet).
+- **RIO Australia** is the user's dad's commercial cleaning business in south-east Melbourne. It was formerly "Rio Clean Group" (riocleangroup.com.au). The site is live at **https://rioaustralia.com.au**.
 - It has one division for now: **Cleaning** (`/cleaning`). Don't add future divisions until the owner asks.
 - Target customers: offices (law, accounting, any office), medical and dental clinics, and real estate agencies. **Fixed recurring contracts only.** No Airbnb, residential or one-off homes.
-- Service area: south-east Melbourne and the Mornington Peninsula, from Cranbourne (and surrounds) down to Mornington.
+- Service area: say **"South-east Melbourne to the Mornington Peninsula"**, broadly. Don't narrow it to "Cranbourne to Mornington" (the owner asked for this in Dec 2026). The suburb chips are examples, not limits.
 - Services: commercial cleaning 1 to 5 times a week, steam cleaning, and window cleaning up to 10 m.
 - Pricing is quote-based after a free on-site walkthrough. Never publish prices.
 
