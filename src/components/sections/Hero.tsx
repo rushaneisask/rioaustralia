@@ -49,7 +49,7 @@ export function Hero({
             </Button>
           </div>
           {points ? (
-            <ul className="mt-1 flex flex-wrap gap-x-5 gap-y-2">
+            <ul className="mt-1 flex max-w-lg flex-wrap gap-x-5 gap-y-2">
               {points.map((p) => (
                 <li key={p} className="inline-flex items-center gap-2 text-[0.95rem] font-medium text-teal-900">
                   <span className="grid h-5 w-5 place-items-center rounded-full bg-aqua-100 text-teal-700">

@@ -60,6 +60,7 @@ export const site = {
     primaryCta: { label: "Get a free quote", href: "/contact/" },
     secondaryCta: { label: "See how we clean", href: "/cleaning/#method" },
     trustPoints: [
+      "$20M public liability insurance",
       "Police-checked cleaners",
       "Free on-site quote",
       "1 to 5 cleans a week",
@@ -244,8 +245,8 @@ export const site = {
           body: "Everyone who cleans your site is police-checked and trained in our method.",
         },
         {
-          title: "Certificate of currency up front",
-          body: "You'll have our public liability certificate of currency before anyone starts on your site.",
+          title: "$20M public liability insurance",
+          body: "We hold $20 million public liability insurance, and you'll have our certificate of currency before anyone starts on your site.",
         },
         {
           title: "Free, no-obligation quote",
@@ -317,7 +318,7 @@ export const site = {
         },
         {
           q: "Can I see your insurance?",
-          a: "Yes. You'll receive our public liability certificate of currency before anyone starts work on your site.",
+          a: "Yes. We hold $20 million public liability insurance, and we'll send you our certificate of currency before anyone starts work on your site.",
         },
         {
           q: "Which areas do you cover?",
