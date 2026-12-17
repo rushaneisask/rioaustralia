@@ -272,6 +272,10 @@ export const site = {
       lead:
         "We clean right across south-east Melbourne and down the Mornington Peninsula. These are just some of the suburbs we cover, so if yours isn't here, ask us anyway.",
       list: [
+        "Dandenong",
+        "Narre Warren",
+        "Berwick",
+        "Pakenham",
         "Cranbourne",
         "Cranbourne North",
         "Cranbourne East",
@@ -291,6 +295,7 @@ export const site = {
         "Mount Eliza",
         "Mornington",
         "Mount Martha",
+        "Rosebud",
       ],
     },
 
